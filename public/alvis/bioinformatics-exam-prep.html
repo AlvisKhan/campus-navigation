@@ -35,6 +35,12 @@ h1{font-size:clamp(2.15rem,5.75vw,4.25rem);line-height:1.03;letter-spacing:-.055
 .explanation h3{font-size:1.27rem;letter-spacing:-.025em;line-height:1.25;margin:0 0 .55rem}
 .explanation p{margin:.65rem 0;max-width:72ch}
 .explanation strong{color:#213a91}
+.study-figure{margin:0 0 1.65rem;padding:.85rem;background:#f3f6ff;border:1px solid var(--rule);border-radius:6px}
+.study-figure header{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:.35rem .8rem;margin-bottom:.65rem}
+.study-figure h2{font-size:1.05rem;margin:0}
+.study-figure header a{color:var(--blue);font-size:.88rem}
+.study-figure img{max-height:420px}
+.study-figure .zoom::after{content:"Enlarge figure";font-size:.83rem;color:var(--blue);margin-top:.5rem;text-decoration:underline;text-underline-offset:.18em}
 .plate{display:grid;gap:1.25rem}
 figure{margin:0;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
 .zoom{display:grid;place-items:center;width:100%;border:0;background:white;padding:.9rem;cursor:zoom-in}
@@ -121,6 +127,23 @@ skip.addEventListener('click', event => {
   event.preventDefault();
   document.querySelector('main h1:not([hidden] h1)').focus();
 });
+
+for (const chapter of pages) {
+  const figures = chapter.querySelectorAll('[data-panel="figures"] figure');
+  if (!figures.length) continue;
+
+  const section = document.createElement('section');
+  section.className = 'study-figure';
+  const header = document.createElement('header');
+  const heading = document.createElement('h2');
+  heading.textContent = 'Original PDF figure';
+  const link = document.createElement('a');
+  link.href = chapter.querySelector('[data-tab="figures"]').getAttribute('href');
+  link.textContent = figures.length > 1 ? `See all ${figures.length} figures →` : 'Open Figures →';
+  header.append(heading, link);
+  section.append(header, figures[0].cloneNode(true));
+  chapter.querySelector('[data-panel="learn"]').querySelector('h2').after(section);
+}
 
 for (const button of document.querySelectorAll('.zoom')) {
   button.addEventListener('click', () => {
