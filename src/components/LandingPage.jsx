@@ -61,6 +61,13 @@ export default function LandingPage({ onNavigateToCampus, onNavigateToFreshers, 
           <p className="landing-tagline">
             The all-in-one companion for NIT Silchar students. Navigate every corner of campus with real-time GPS and unlock curated 1st-year survival guides, drive links, and essential contacts.
           </p>
+          <a className="landing-3d-link" href="/3d">
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round">
+              <path d="M12 2 2.5 7v10l9.5 5 9.5-5V7L12 2Zm0 20V12L2.5 7M12 12l9.5-5" />
+            </svg>
+            Explore campus in 3D
+            <span aria-hidden="true">→</span>
+          </a>
         </div>
 
         {/* Two Equal Primary Option Cards */}

@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/3d",
+      "destination": "/3d/index.html"
+    },
+    {
       "source": "/alvis/OOP:rest*",
       "destination": "/alvis/OOP_in_Cpp_Interactive_Mastery_Guide.html"
     },

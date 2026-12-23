@@ -293,6 +293,26 @@
   margin: 0;
 }
 
+.landing-3d-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+  padding: 12px 20px;
+  border: 1px solid #38bdf880;
+  border-radius: 999px;
+  background: #0284c71a;
+  color: #67e8f9;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.landing-3d-link:hover,
+.landing-3d-link:focus-visible {
+  background: #0284c738;
+  border-color: #67e8f9;
+}
+
 /* Two Equal Primary Action Cards Grid */
 .landing-cards-grid {
   display: grid;
