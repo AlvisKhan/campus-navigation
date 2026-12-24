@@ -292,6 +292,12 @@ function MapHudControls({
             </button>
           );
         })}
+        <a className="layer-pill layer-3d-link" href="/3d" title="Explore campus in 3D">
+          <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round">
+            <path d="M12 2 2.5 7v10l9.5 5 9.5-5V7L12 2Zm0 20V12L2.5 7M12 12l9.5-5" />
+          </svg>
+          3D
+        </a>
       </div>
     </div>
   );

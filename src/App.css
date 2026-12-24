@@ -966,6 +966,11 @@ body, html, #root {
   transition: all 0.15s ease;
 }
 
+.layer-switcher-pills .layer-3d-link {
+  color: var(--neon-cyan);
+  text-decoration: none;
+}
+
 .layer-pill:hover {
   color: #ffffff;
   background: rgba(30, 41, 59, 0.6);
